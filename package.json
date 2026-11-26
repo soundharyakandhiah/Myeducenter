@@ -18,5 +18,10 @@
   "dependencies": {
     "bcrypt": "^6.0.0",
     "pg": "^8.20.0"
+  },
+  "pnpm": {
+  "overrides": {
+    "esbuild": "0.25.2"
   }
+}
 }
