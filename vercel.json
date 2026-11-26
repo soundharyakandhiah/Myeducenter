@@ -1,6 +1,18 @@
 {
-  "rewrites": [
-    { "source": "/api/:path*", "destination": "https://YOUR-APP.onrender.com/api/:path*" },
-    { "source": "/(.*)", "destination": "/index.html" }
-  ]
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "api-server": {
+      "root": "artifacts/api-server",
+      "framework": "express"
+    },
+    "mockup-sandbox": {
+      "root": "artifacts/mockup-sandbox",
+      "framework": "vite"
+    },
+    "tuition-center": {
+      "root": "artifacts/tuition-center",
+      "framework": "vite"
+    }
+  },
+  "rewrites": []
 }
